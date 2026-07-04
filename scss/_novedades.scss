@@ -1,0 +1,39 @@
+.novedades{
+    justify-content: center;
+    align-items: center;
+    .divNov{
+        margin-top: 50px;
+        align-items: center;
+        text-align: center;
+        .tituloNov{
+        }
+    }
+    .carousel-inner{
+        align-items: center;
+        justify-content: center;
+        div{
+            iframe{
+                width: 900px;
+                height: 506px;
+                margin-top: 30px;
+                display: block;
+                margin: auto;
+                margin-top: 80px;
+                margin-bottom: 80px;
+                @include nueveCuarenta{
+                    width: 600px;
+                    height: 337px;
+                }
+                @include seiscientos{
+                    width: 400px;
+                    height: 225px;
+                }
+                @include cuatrocientos{
+                    width: 300px;
+                    height: 168px;
+                }
+            }
+        }
+    }
+
+}

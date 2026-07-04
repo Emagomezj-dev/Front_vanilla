@@ -1,0 +1,43 @@
+
+@mixin nueveCuarenta{
+    @media screen and (max-width: 940px){
+        @content;
+    }
+}
+
+@mixin sieteSesenta{
+    @media screen and (max-width: 760px){
+        @content;
+    }
+}
+
+@mixin nueveNoventayDos{
+    @media screen and (max-width: 992px){
+        @content;
+    }
+}
+
+@mixin seiscientos{
+    @media screen and (max-width: 600px){
+        @content;
+    }
+}
+
+@mixin cuatrocientos{
+    @media screen and (max-width: 400px){
+        @content;
+    }
+}
+
+@mixin rango1{
+    @media (768px <= width <= 991px){
+        @content;
+    }
+}
+
+@mixin rango2{
+    @media (min-width: 992px) and (max-width: 1050px){
+        @content;
+    }
+}
+
